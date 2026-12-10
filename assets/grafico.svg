@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+<rect width="640" height="400" fill="#ffffff"/>
+<text x="320" y="34" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#1a5276">Teoria dos Conjuntos — diagramas de Venn</text>
+<circle cx="250" cy="160" r="105" fill="#d6eaf8" fill-opacity="0.6" stroke="#1a5276" stroke-width="2"/>
+<circle cx="390" cy="160" r="105" fill="#f9e79f" fill-opacity="0.6" stroke="#b7950b" stroke-width="2"/>
+<circle cx="320" cy="270" r="105" fill="#d5f5e3" fill-opacity="0.6" stroke="#27ae60" stroke-width="2"/>
+<text x="195" y="110" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" fill="#1a5276">A</text>
+<text x="445" y="110" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" fill="#7d6608">B</text>
+<text x="320" y="355" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" fill="#1e8449">C</text>
+<text x="320" y="160" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="middle" fill="#333333">A ∩ B</text>
+<text x="320" y="385" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" fill="#555555">P({a, b, c}) tem 8 elementos — |P(A)| = 2^|A|</text>
+</svg>
