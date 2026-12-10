@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200">
+<rect width="640" height="200" rx="16" fill="#1a5276"/>
+<circle cx="120" cy="100" r="52" fill="#d6eaf8" fill-opacity="0.55" stroke="#ffffff" stroke-width="3"/>
+<circle cx="180" cy="100" r="52" fill="#f9e79f" fill-opacity="0.55" stroke="#ffffff" stroke-width="3"/>
+<text x="150" y="112" font-family="DejaVu Sans, sans-serif" font-size="28" text-anchor="middle" fill="#ffffff">∩</text>
+<text x="330" y="92" font-family="DejaVu Sans, sans-serif" font-size="44" font-weight="bold" fill="#ffffff">ARA 339</text>
+<text x="330" y="132" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#d6eaf8">Teoria dos Conjuntos</text>
+<text x="330" y="164" font-family="DejaVu Sans, sans-serif" font-size="16" font-style="italic" fill="#aed6f1">“Tudo começa com o vazio.”</text>
+</svg>
